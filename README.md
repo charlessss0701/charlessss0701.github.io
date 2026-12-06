@@ -2,16 +2,6 @@
 
 An original, lightweight personal portfolio built with HTML5, CSS3, and vanilla JavaScript. It is designed as a flexible starting point: personal details, projects, writing, and experience can be added as they take shape.
 
-## Run locally
-
-No build step or dependencies are required. From this directory, start a static server:
-
-```bash
-python -m http.server 8000
-```
-
-Then open <http://localhost:8000>.
-
 ## Project structure
 
 ```text
@@ -41,4 +31,3 @@ The GitHub Actions workflow publishes the repository root to GitHub Pages whenev
 ## License
 
 Copyright © 2026 charlessss0701. All rights reserved.
-
