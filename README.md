@@ -2,6 +2,10 @@
 
 An original, lightweight personal portfolio built with HTML5, CSS3, and vanilla JavaScript. It is designed as a flexible starting point: personal details, projects, writing, and experience can be added as they take shape.
 
+## Website
+
+Visit the live portfolio: [https://charlessss0701.github.io/](https://charlessss0701.github.io/)
+
 ## Project structure
 
 ```text
